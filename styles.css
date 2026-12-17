@@ -57,6 +57,11 @@ h1 { font-size:clamp(70px,14vw,196px); font-weight:800; line-height:1.1; letter-
 details { border-bottom:1.5px solid var(--ink); }details:first-child { border-top:1.5px solid var(--ink); }summary { position:relative; padding:23px 34px 23px 0; list-style:none; cursor:pointer; font-size:1rem; font-weight:500; }summary::-webkit-details-marker { display:none; }summary::after { content:'+'; position:absolute; right:0; top:16px; font-size:25px; color:var(--accent); }details[open] summary::after { content:'−'; }details p { font-size:1rem; color:var(--muted); line-height:1.8; margin:0 25px 23px 0; }
 .support { display:grid; grid-template-columns:1fr 1fr; gap:70px; padding:48px; background:var(--peach); border:1.5px solid var(--ink); border-radius:8px; margin-bottom:30px; }.support h2 { font-size:clamp(34px,3.8vw,55px); line-height:1.12; letter-spacing:-1.6px; margin-top:23px; }.support-copy { align-self:center; max-width:430px; }.support-copy>p { font-size:1rem; line-height:1.8; }.support-copy .arrow-link { background:var(--paper); }
 .support-details { padding:10px 0 35px; }.tiers { display:grid; grid-template-columns:repeat(4,1fr); gap:25px; }.tiers strong { display:block; font:600 28px 'Fraunces',serif; margin-bottom:10px; }.tiers span,.support-details>p { font-size:1rem; color:var(--muted); }.support-details>p { margin-top:25px; max-width:850px; }
+.faq-contact {
+    text-align: center;
+    margin-top: 40px;
+}
+
 footer { display:grid; grid-template-columns:1fr 1.6fr auto; gap:30px; align-items:center; padding:30px 0; border-top:1.5px solid var(--ink); }footer p { font-size:.75rem; color:var(--muted); line-height:1.9; }.back-link { font-size:.875rem; text-decoration:none; }footer .brand { font-size:.875rem; }footer .bunny-mark { width:34px; height:27px; }
 @media(max-width:1100px) {
  .brand { font-size:.75rem; }nav { gap:20px; }.hero { padding:22px; }.hero-grid { gap:25px; grid-template-columns:1.1fr 1fr; }.cover-story { padding:22px; }.cover-footnote { display:none; }.cover-story h2 { margin-top:25px; }.story-grid { gap:45px; }.section-heading { display:block; }.section-heading>p { max-width:none; margin-top:18px; }.questions-grid { gap:45px; }.support { padding:35px; gap:40px; }.item-title { margin-inline:16px; }.item-title h3 { font-size:24px; }.day-item>p { margin-inline:16px; }.item-category { margin-inline:16px; }
